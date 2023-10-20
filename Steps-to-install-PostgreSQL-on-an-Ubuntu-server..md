@@ -1,0 +1,48 @@
+Welcome to the Tah-Rean wiki!
+[Tahrean.com](https.tahrean.com)
+1. First, refresh your server’s local package index by running the following command:
+```
+sudo apt update
+```
+2. Then, install the Postgres package along with a -contrib package that adds some additional utilities and functionality:
+```
+sudo apt install postgresql postgresql-contrib
+```
+3. Ensure that the service is started:
+```
+sudo systemctl start postgresql.service
+```
+
+4. By default, Postgres uses a concept called "roles" to handle authentication and authorization. These are, in some ways, similar to regular Unix-style users and groups. Upon installation, Postgres is set up to use ident authentication, meaning that it associates Postgres roles with a matching Unix/Linux system account. If a role exists within Postgres, a Unix/Linux username with the same name is able to sign in as that role.
+
+5. The installation procedure created a user account called `postgres` that is associated with the default Postgres role. You can switch over to the `postgres` account on your server by running the following command:
+```
+sudo -i -u postgres
+```
+
+6. Then you can access the Postgres prompt by running:
+```
+psql
+```
+
+7. To create a new user in PostgreSQL, you can run the following command while logged in as the `postgres` user:
+
+```
+createuser --createdb <username>
+```
+
+8. To create a new database in PostgreSQL, you can run the following command while logged in as the `postgres` user:
+```
+createdb <database>
+```
+
+9. To grant permissions to the user on the database, connect to the PostgreSQL shell by running:
+```
+sudo -u postgres psql
+```
+
+10. Then run the following command:
+```
+GRANT ALL PRIVILEGES ON DATABASE <database> TO <username>;
+```
+Enjoy your day. Thanks.
