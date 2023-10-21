@@ -25,11 +25,15 @@ sudo -i -u postgres
 psql
 ```
 
-7. To create a new user in PostgreSQL, you can run the following command while logged in as the `postgres` user:
-
+7. Create a new user with a password by running the following commands:
 ```
-createuser --createdb <username>
+sudo -u postgres createuser --interactive
+Enter name of role to add: <username>
+Shall the new role be a superuser? (y/n) y
+sudo -u postgres psql
+ALTER USER <username> WITH PASSWORD '<password>';
 ```
+  * remine. Do not miss add `;`.
 
 8. To create a new database in PostgreSQL, you can run the following command while logged in as the `postgres` user:
 ```
