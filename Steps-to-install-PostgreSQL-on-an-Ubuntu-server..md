@@ -45,4 +45,5 @@ sudo -u postgres psql
 ```
 GRANT ALL PRIVILEGES ON DATABASE <database> TO <username>;
 ```
+By default, the Postgresql database listens on port `5432`. If you want to change this port, you must edit the PGPORT environment variable in /etc/rc.
 Enjoy your day. Thanks.
