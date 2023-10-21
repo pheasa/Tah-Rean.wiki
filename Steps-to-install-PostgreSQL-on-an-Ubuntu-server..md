@@ -34,6 +34,11 @@ Shall the new role be a superuser? (y/n) y
 sudo -u postgres psql
 ALTER USER <username> WITH PASSWORD '<password>';
 ```
+***OR***
+```
+sudo -u postgres createuser <name> -P
+```
+  
 * remine. Do not miss add `;`.  
 
 **8. To create a new database in PostgreSQL, you can run the following command while logged in as the `postgres` user:**
@@ -53,5 +58,8 @@ sudo -u postgres psql
 ```
 GRANT ALL PRIVILEGES ON DATABASE <database> TO <username>;
 ```  
+**11. Other commend for use in ```sudo -u postgres psql ```**
+* To show port ```SHOW port;```
+  
 By default, the Postgresql database listens on port `5432`. If you want to change this port, you must edit the PGPORT environment variable in /etc/rc.
 Enjoy your day. Thanks.
