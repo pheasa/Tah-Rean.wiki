@@ -64,6 +64,7 @@ GRANT ALL PRIVILEGES ON DATABASE <database> TO <username>;
 > SOLUTION `UPDATE pg_database SET datistemplate='false' WHERE datname='<Database Name>';`.
 * To list DATABASE `\l` or `\list`.
 * To list DATABASE USER `\du`.
+* To create user `CREATE USER <name> WITH PASSWORD '<password>';`.
   
 By default, the Postgresql database listens on port `5432`. If you want to change this port, you must edit the PGPORT environment variable in /etc/rc.
 Enjoy your day. Thanks.
