@@ -58,8 +58,12 @@ sudo -u postgres psql
 ```
 GRANT ALL PRIVILEGES ON DATABASE <database> TO <username>;
 ```  
-**11. Other commend for use in ```sudo -u postgres psql ```**
+**Other commend for use in ```sudo -u postgres psql ```**
 * To show port ```SHOW port;```
+* ISSUE`ERROR:  cannot drop a template database`
+> SOLUTION `UPDATE pg_database SET datistemplate='false' WHERE datname='<Database Name>';`.
+* To list DATABASE `\l` or `\list`.
+* To list DATABASE USER `\du`.
   
 By default, the Postgresql database listens on port `5432`. If you want to change this port, you must edit the PGPORT environment variable in /etc/rc.
 Enjoy your day. Thanks.
