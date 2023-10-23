@@ -65,6 +65,7 @@ GRANT ALL PRIVILEGES ON DATABASE <database> TO <username>;
 * To list DATABASE `\l` or `\list`.
 * To list DATABASE USER `\du`.
 * To create user `CREATE USER <name> WITH PASSWORD '<password>';`.
+* To create database `CREATE DATABASE <name>;`.
   
 By default, the Postgresql database listens on port `5432`. If you want to change this port, you must edit the PGPORT environment variable in /etc/rc.
 Enjoy your day. Thanks.
